@@ -1,5 +1,6 @@
 <resources>
     <string name="app_name">ArchiTV</string>
-    <string name="title">ArchiTV for Archillect</string>
-    <string name="desc">Sounds of the Internet</string>
+    <string name="privacy_title">Privacy policy</string>
+    <string name="privacy_text">ArchiTV is an independent app by linuxct. It has no accounts, ads, purchases, developer analytics, or developer crash reporting.\n\nWhen you watch or use the silent screensaver, Android WebView connects directly to Archillect and its media hosts over HTTPS. SoundCloud and its media hosts are contacted when you enable the soundtrack. Providers receive information such as your IP address, browser or device information, and media requests. They may use cookies or local browser storage under their own privacy policies. ArchiTV does not send this data to a developer-operated server.\n\nNo user-granted permissions are needed. To remove cached content and website data, clear ArchiTV’s storage in Android Settings. ArchiTV is not designed for children. Live content can change.\n\nPrivacy questions: architv@linuxct.space. We use messages only to respond and delete them when no longer needed.</string>
+    <string name="privacy_close">Close</string>
 </resources>

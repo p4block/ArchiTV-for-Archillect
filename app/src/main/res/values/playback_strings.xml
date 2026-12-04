@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="playback_welcome">A live gallery of artwork selected by Archillect. The soundtrack is off by default.</string>
+    <string name="playback_watch">Watch live</string>
+    <string name="playback_pause">Pause</string>
+    <string name="playback_paused_title">Playback paused</string>
+    <string name="playback_paused_body">Resume to join what’s live now. Earlier artwork isn’t saved.</string>
+    <string name="playback_resume">Resume live</string>
+    <string name="playback_loading_title">Joining the live channel…</string>
+    <string name="playback_loading_body">Waiting for artwork from Archillect TV.</string>
+    <string name="playback_live_title">Archillect TV · Live</string>
+    <string name="playback_live_touch">Tap the artwork to show controls.</string>
+    <string name="playback_live_dpad">Press a direction to show controls, or OK to pause when they’re hidden.</string>
+    <string name="playback_show_controls">Show playback controls</string>
+    <string name="playback_hide_controls">Hide controls</string>
+    <string name="playback_soundtrack_on">Soundtrack: On</string>
+    <string name="playback_soundtrack_off">Soundtrack: Off</string>
+    <string name="playback_soundtrack_background">Soundtrack turned off when you left playback. Turn it on again if you want to listen.</string>
+    <string name="playback_soundtrack_interrupted">Another app interrupted the soundtrack. The art will continue without sound.</string>
+    <string name="playback_soundtrack_unavailable">Soundtrack couldn’t start. Try again when other audio has stopped.</string>
+    <string name="playback_retry">Retry</string>
+    <string name="playback_error_title">Live channel unavailable</string>
+    <string name="playback_error_body">Check your internet connection, then retry. If the channel is still unavailable, try again later.</string>
+    <string name="playback_webview_title">WebView unavailable</string>
+    <string name="playback_webview_body">Install, update, or enable Android System WebView (or Chrome if your device uses it for WebView), then return and retry.</string>
+    <string name="playback_settings">Open Settings</string>
+    <string name="playback_settings_unavailable">Open Settings from your device’s home screen.</string>
+</resources>

@@ -1,6 +1,6 @@
 # ArchiTV — Privacy Policy
 
-**Effective date:** 2 November 2025
+**Effective date:** 4 December 2026
 
 ## 1) Who we are
 - **App:** ArchiTV
@@ -8,41 +8,20 @@
 - **Contact:** *architv@linuxct.space*
 
 ## 2) What the app does
-ArchiTV is a simple Android application that displays the Archillect “TV” experience inside a standard Android WebView. It has no account system, no analytics, no advertising, and no in-app purchases.
+ArchiTV is an independent Android TV and Android app for the public Archillect TV channel. It has no accounts, advertising, purchases, or developer-operated analytics or crash reporting.
 
-## 3) Data we collect
-**We do not collect, store, share, or sell any personal data.**
-- No identifiers (e.g., device ID, advertising ID)
-- No analytics/telemetry SDKs
-- No crash reporting tied to individuals
-- No server-side logs linked to a user
+## 3) Third-party requests
+When you start the channel or use the screensaver, the embedded Android WebView connects directly to Archillect and its media hosts to display the live artwork. If you enable the optional soundtrack, it also connects to SoundCloud and its media hosts. The screensaver is silent and does not request the soundtrack.
 
-## 4) Permissions
-- **INTERNET** — required solely to load Archillect content.
-No other runtime permissions are requested. If a future version requires additional permissions or features, this policy will be updated before release.
+Those providers receive information needed to serve their content, such as your IP address, browser or device information, and what was requested. They may use cookies or local browser storage subject to their own policies. ArchiTV does not send this information to a developer-operated server. See [Archillect](https://archillect.com/about) and [SoundCloud's privacy policy](https://soundcloud.com/pages/privacy) for information about their services.
 
-## 5) Third-party content and WebView
-The app loads content from **Archillect (archillect.com)** and assets that site serves (images, scripts, CDNs). Those third-party services may process data typical of web requests (e.g., IP address, user-agent, cookies set by their site).
-- We **do not control** and **cannot access** third-party cookies or trackers set by those sites from within our app.
-- If you follow links that leave Archillect, those destinations have their own privacy practices. Please review their policies.
+## 4) Permissions, storage, and retention
+ArchiTV declares the Android Internet permission to access the live channel. No user-granted permission is required. Requests use encrypted HTTPS connections. WebView may cache content and store website data locally; you can remove it with Android's **Clear storage** control for ArchiTV. The developer does not maintain a service that stores user profiles or viewing histories.
 
-## 6) Children’s privacy
-ArchiTV targets a general audience and does not knowingly collect personal data from children.
+If you contact us, we use the information in your message to respond and delete it when it is no longer needed. To ask about the data a content provider processes, contact that provider directly.
 
-## 7) Security
-ArchiTV does not maintain servers for this app and does not store user data. Network traffic is handled by the Android WebView component using the platform’s transport security.
+## 5) Children and changes
+ArchiTV is not designed for children. The channel is curated by a third party and can change. If our privacy practices change, we will update this policy and the Google Play listing.
 
-## 8) Data retention
-Not applicable. We do not collect or retain personal data.
-
-## 9) International transfers
-Not applicable to us (we do not process personal data). Any transfers performed by third-party websites you view in the WebView are governed by those parties’ policies.
-
-## 10) Your rights
-Because we do not collect personal data, there is nothing for us to access, correct, delete, or export. If you contact us, we will only use the information you provide to address your inquiry and then delete it once it’s no longer needed.
-
-## 11) Changes to this policy
-If the app ever adds analytics, ads, accounts, or otherwise begins collecting data, we will update this policy and our store listing **before** releasing such changes.
-
-## 12) Contact
+## 6) Contact
 Questions about this policy? Email us at *architv@linuxct.space*.

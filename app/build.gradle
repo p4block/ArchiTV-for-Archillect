@@ -1,49 +1,50 @@
-ext {
-    defaultApplicationId = 'space.linuxct.architv'
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.plugin.compose'
 }
-apply plugin: 'com.android.application'
-
 
 android {
-    compileSdk 36
-
-    defaultConfig {
-        applicationId defaultApplicationId
-        minSdkVersion 27
-        targetSdkVersion 36
-        versionCode 13
-        versionName '2.3'
+    namespace 'space.linuxct.architv'
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
 
-    buildTypes {
-        debug {
-            buildConfigField "String", "SERVER_URL", '"https://archillect.com/tv?utm_source=architv&utm_campaign=architv"'
-        }
+    defaultConfig {
+        applicationId 'space.linuxct.architv'
+        minSdk 27
+        targetSdk 36
+        versionCode 14
+        versionName '3.0'
+    }
 
-        release {
-            buildConfigField "String", "SERVER_URL", '"https://archillect.com/tv?utm_source=architv&utm_campaign=architv"'
-            minifyEnabled true
-            shrinkResources true
-            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-        }
+    buildFeatures {
+        compose true
     }
 
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
 
-    namespace 'space.linuxct.architv'
-    buildFeatures {
-        buildConfig true
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+        }
     }
 }
 
 dependencies {
-    implementation fileTree(dir: 'libs', include: ['*.jar'])
-    implementation(platform("org.jetbrains.kotlin:kotlin-bom:2.2.21"))
-    implementation 'androidx.recyclerview:recyclerview:1.4.0'
-    implementation 'androidx.leanback:leanback:1.2.0'
-    implementation 'com.github.bumptech.glide:glide:5.0.5'
+    implementation platform('androidx.compose:compose-bom:2026.12.00')
+    implementation 'androidx.activity:activity-compose:1.13.0'
+    implementation 'androidx.compose.foundation:foundation'
+    implementation 'androidx.compose.ui:ui'
+    implementation 'androidx.compose.material3:material3'
+    implementation 'androidx.tv:tv-material:1.1.0'
+    implementation 'androidx.compose.material:material-icons-extended'
+    implementation 'androidx.webkit:webkit:1.18.0'
 }
 
